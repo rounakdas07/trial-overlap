@@ -1,0 +1,615 @@
+{
+  "country_order": [
+    "Spain",
+    "Germany",
+    "France"
+  ],
+  "ranking_rule": "Shared NCT IDs descending; then distinct normalised lead sponsors descending; then site keys alphabetically.",
+  "candidate_count": 174263,
+  "top_combinations": [
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | paris | institut curie"
+      ],
+      "shared_trials": 6,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 1
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | toulouse | chu de toulouse hopital larrey"
+      ],
+      "shared_trials": 6,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 2
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital universitario 12 de octubre",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | paris | institut curie"
+      ],
+      "shared_trials": 6,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 3
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital universitario 12 de octubre",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | toulouse | chu de toulouse hopital larrey"
+      ],
+      "shared_trials": 6,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 4
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | rennes | centre hospitalier universitaire de rennes hopital pontchaillou"
+      ],
+      "shared_trials": 5,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 5
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital universitario 12 de octubre",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | rennes | centre hospitalier universitaire de rennes hopital pontchaillou"
+      ],
+      "shared_trials": 5,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 6
+    },
+    {
+      "sites": [
+        "spain | seville | hospital universitario virgen del rocio",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | paris | institut curie"
+      ],
+      "shared_trials": 5,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745"
+      ],
+      "rank": 7
+    },
+    {
+      "sites": [
+        "spain | seville | hospital universitario virgen del rocio",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | toulouse | chu de toulouse hopital larrey"
+      ],
+      "shared_trials": 5,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745"
+      ],
+      "rank": 8
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | paris | groupe hospitalier paris saint joseph"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 4,
+      "nct_ids": [
+        "NCT06472245",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07222566"
+      ],
+      "rank": 9
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | halle | krankenhaus martha maria halle dolau",
+        "france | paris | groupe hospitalier paris saint joseph"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 4,
+      "nct_ids": [
+        "NCT06472245",
+        "NCT06855771",
+        "NCT06890598",
+        "NCT07222566"
+      ],
+      "rank": 10
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital general universitario gregorio maranon",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | paris | groupe hospitalier paris saint joseph"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 4,
+      "nct_ids": [
+        "NCT06472245",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07222566"
+      ],
+      "rank": 11
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital general universitario gregorio maranon",
+        "germany | halle | krankenhaus martha maria halle dolau",
+        "france | paris | groupe hospitalier paris saint joseph"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 4,
+      "nct_ids": [
+        "NCT06472245",
+        "NCT06890598",
+        "NCT07222566",
+        "NCT07288177"
+      ],
+      "rank": 12
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital universitario 12 de octubre",
+        "germany | halle | krankenhaus martha maria halle dolau",
+        "france | paris | groupe hospitalier paris saint joseph"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 4,
+      "nct_ids": [
+        "NCT06855771",
+        "NCT06890598",
+        "NCT07222566",
+        "NCT07288177"
+      ],
+      "rank": 13
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | marseille | assistance publique hopitaux de marseille hopital nord"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06561386",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07144280"
+      ],
+      "rank": 14
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | pessac | chu bordeaux haut leveque"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745"
+      ],
+      "rank": 15
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | villejuif | gustave roussy"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06472245",
+        "NCT06890598",
+        "NCT07144280"
+      ],
+      "rank": 16
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | halle | krankenhaus martha maria halle dolau",
+        "france | paris | institut curie"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06119581",
+        "NCT06758401",
+        "NCT06855771",
+        "NCT06890598"
+      ],
+      "rank": 17
+    },
+    {
+      "sites": [
+        "spain | barcelona | hospital universitari vall d hebron",
+        "germany | munchen | klinikum der ludwig maximilians universitaet muenchen",
+        "france | paris | hopitaux universitaires paris centre hopital cochin"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06561386",
+        "NCT06855771",
+        "NCT06875310",
+        "NCT07222566"
+      ],
+      "rank": 18
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital general universitario gregorio maranon",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | paris | institut curie"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 19
+    },
+    {
+      "sites": [
+        "spain | madrid | hospital general universitario gregorio maranon",
+        "germany | grosshansdorf | lungenclinic grosshansdorf",
+        "france | rennes | centre hospitalier universitaire de rennes hopital pontchaillou"
+      ],
+      "shared_trials": 4,
+      "shared_sponsors": 3,
+      "nct_ids": [
+        "NCT06758401",
+        "NCT06890598",
+        "NCT07063745",
+        "NCT07144280"
+      ],
+      "rank": 20
+    }
+  ],
+  "sites": {
+    "france | marseille | assistance publique hopitaux de marseille hopital nord": {
+      "facility": "Assistance Publique - Hopitaux de Marseille, Hopital Nord",
+      "city": "Marseille",
+      "country": "France",
+      "raw_variants": [
+        [
+          "Assistance Publique - Hopitaux de Marseille, Hopital Nord",
+          "Marseille",
+          "France"
+        ],
+        [
+          "Assistance Publique Hôpitaux de Marseille - Hôpital Nord",
+          "Marseille",
+          "France"
+        ]
+      ]
+    },
+    "france | paris | groupe hospitalier paris saint joseph": {
+      "facility": "Groupe Hospitalier Paris Saint Joseph",
+      "city": "Paris",
+      "country": "France",
+      "raw_variants": [
+        [
+          "Groupe Hospitalier Paris Saint Joseph",
+          "Paris",
+          "France"
+        ],
+        [
+          "Groupe Hospitalier Paris Saint-Joseph",
+          "Paris",
+          "France"
+        ],
+        [
+          "Groupe hospitalier Paris saint Joseph",
+          "Paris",
+          "France"
+        ]
+      ]
+    },
+    "france | paris | hopitaux universitaires paris centre hopital cochin": {
+      "facility": "Hopitaux Universitaires Paris Centre-Hopital Cochin",
+      "city": "Paris",
+      "country": "France",
+      "raw_variants": [
+        [
+          "Hopitaux Universitaires Paris Centre-Hopital Cochin",
+          "Paris",
+          "France"
+        ]
+      ]
+    },
+    "france | paris | institut curie": {
+      "facility": "Institut Curie",
+      "city": "Paris",
+      "country": "France",
+      "raw_variants": [
+        [
+          "Institut Curie",
+          "Paris",
+          "France"
+        ]
+      ]
+    },
+    "france | pessac | chu bordeaux haut leveque": {
+      "facility": "CHU Bordeaux Haut-Leveque",
+      "city": "Pessac",
+      "country": "France",
+      "raw_variants": [
+        [
+          "CHU Bordeaux Haut-Leveque",
+          "Pessac",
+          "France"
+        ]
+      ]
+    },
+    "france | rennes | centre hospitalier universitaire de rennes hopital pontchaillou": {
+      "facility": "Centre Hospitalier Universitaire de Rennes - Hopital Pontchaillou",
+      "city": "Rennes",
+      "country": "France",
+      "raw_variants": [
+        [
+          "Centre Hospitalier Universitaire de Rennes - Hopital Pontchaillou",
+          "Rennes",
+          "France"
+        ],
+        [
+          "Centre Hospitalier Universitaire de Rennes - Hôpital Pontchaillou",
+          "Rennes",
+          "France"
+        ]
+      ]
+    },
+    "france | toulouse | chu de toulouse hopital larrey": {
+      "facility": "CHU de Toulouse - Hopital Larrey",
+      "city": "Toulouse",
+      "country": "France",
+      "raw_variants": [
+        [
+          "CHU de Toulouse - Hopital Larrey",
+          "Toulouse",
+          "France"
+        ]
+      ]
+    },
+    "france | villejuif | gustave roussy": {
+      "facility": "Gustave Roussy",
+      "city": "Villejuif",
+      "country": "France",
+      "raw_variants": [
+        [
+          "Gustave Roussy",
+          "Villejuif",
+          "France"
+        ]
+      ]
+    },
+    "germany | grosshansdorf | lungenclinic grosshansdorf": {
+      "facility": "LungenClinic Grosshansdorf",
+      "city": "Großhansdorf",
+      "country": "Germany",
+      "raw_variants": [
+        [
+          "LungenClinic Grosshansdorf",
+          "Großhansdorf",
+          "Germany"
+        ]
+      ]
+    },
+    "germany | halle | krankenhaus martha maria halle dolau": {
+      "facility": "Krankenhaus Martha-Maria Halle-Dolau",
+      "city": "Halle",
+      "country": "Germany",
+      "raw_variants": [
+        [
+          "Krankenhaus Martha-Maria Halle-Dolau",
+          "Halle",
+          "Germany"
+        ],
+        [
+          "Krankenhaus Martha-Maria Halle-Dölau",
+          "Halle",
+          "Germany"
+        ]
+      ]
+    },
+    "germany | munchen | klinikum der ludwig maximilians universitaet muenchen": {
+      "facility": "Klinikum der Ludwig-Maximilians-Universitaet Muenchen",
+      "city": "München",
+      "country": "Germany",
+      "raw_variants": [
+        [
+          "Klinikum der Ludwig-Maximilians-Universitaet Muenchen",
+          "München",
+          "Germany"
+        ]
+      ]
+    },
+    "spain | barcelona | hospital universitari vall d hebron": {
+      "facility": "Hospital Universitari Vall D Hebron",
+      "city": "Barcelona",
+      "country": "Spain",
+      "raw_variants": [
+        [
+          "Hospital Universitari Vall D Hebron",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall D' Hebron",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall D'Hebron",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall D´Hebron",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall d Hebron",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall d'Hebron",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall d'Hebrón",
+          "Barcelona",
+          "Spain"
+        ],
+        [
+          "Hospital Universitari Vall, d'Hebron",
+          "Barcelona",
+          "Spain"
+        ]
+      ]
+    },
+    "spain | madrid | hospital general universitario gregorio maranon": {
+      "facility": "Hospital General Universitario Gregorio Maranon",
+      "city": "Madrid",
+      "country": "Spain",
+      "raw_variants": [
+        [
+          "Hospital General Universitario Gregorio Maranon",
+          "Madrid",
+          "Spain"
+        ],
+        [
+          "Hospital General Universitario Gregorio Marañon",
+          "Madrid",
+          "Spain"
+        ],
+        [
+          "Hospital General Universitario Gregorio Marañón",
+          "Madrid",
+          "Spain"
+        ]
+      ]
+    },
+    "spain | madrid | hospital universitario 12 de octubre": {
+      "facility": "Hospital Universitario 12 De Octubre",
+      "city": "Madrid",
+      "country": "Spain",
+      "raw_variants": [
+        [
+          "Hospital Universitario 12 De Octubre",
+          "Madrid",
+          "Spain"
+        ],
+        [
+          "Hospital Universitario 12 de Octubre",
+          "Madrid",
+          "Spain"
+        ]
+      ]
+    },
+    "spain | seville | hospital universitario virgen del rocio": {
+      "facility": "Hospital Universitario Virgen Del Rocio",
+      "city": "Seville",
+      "country": "Spain",
+      "raw_variants": [
+        [
+          "Hospital Universitario Virgen Del Rocio",
+          "Seville",
+          "Spain"
+        ],
+        [
+          "Hospital Universitario Virgen Del Rocío",
+          "Seville",
+          "Spain"
+        ],
+        [
+          "Hospital Universitario Virgen del Rocio",
+          "Seville",
+          "Spain"
+        ],
+        [
+          "Hospital Universitario Virgen del Rocío",
+          "Seville",
+          "Spain"
+        ]
+      ]
+    }
+  }
+}

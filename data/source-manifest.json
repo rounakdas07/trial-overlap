@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-12-01",
+  "retrieved_at_utc": "2026-12-01T20:47:42.921787+00:00",
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "parameters": {
+    "query.cond": "Cancer",
+    "query.locn": "Spain OR Germany OR France",
+    "filter.overallStatus": "RECRUITING",
+    "format": "json",
+    "pageSize": 1000,
+    "countTotal": "true"
+  },
+  "reported_total": 2609,
+  "downloaded_records": 2609,
+  "pages": [
+    {
+      "file": "clinicaltrials-001.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Cancer&query.locn=Spain+OR+Germany+OR+France&filter.overallStatus=RECRUITING&format=json&pageSize=1000&countTotal=true",
+      "records": 1000,
+      "sha256_uncompressed": "1aaaa99b2eb00c7f9d58bada97bb093ca7aafc11f5f7011a2eba79b270200e5f"
+    },
+    {
+      "file": "clinicaltrials-002.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Cancer&query.locn=Spain+OR+Germany+OR+France&filter.overallStatus=RECRUITING&format=json&pageSize=1000&countTotal=true&pageToken=ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxuYPes2vQekA",
+      "records": 1000,
+      "sha256_uncompressed": "7d3a59a49232cfe13ffc68728b93fc33fafd43f93e6e05829fdb6b35ff54db3a"
+    },
+    {
+      "file": "clinicaltrials-003.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Cancer&query.locn=Spain+OR+Germany+OR+France&filter.overallStatus=RECRUITING&format=json&pageSize=1000&countTotal=true&pageToken=ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxsZPWg3f0TkA",
+      "records": 609,
+      "sha256_uncompressed": "dc042e1cd60fa2e5edbbdf25580825c8f8c47a10d692ba99810ee108f05acf64"
+    }
+  ]
+}

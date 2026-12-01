@@ -1,0 +1,5 @@
+data/raw/
+.openai/
+dist/
+__pycache__/
+*.pyc
